@@ -9,7 +9,7 @@ const projects = [
     image: "/projects/project1.png",
     tags: ["React.js", "Context API", "JavaScript", "Tailwind CSS"],
     link: "https://green-cart-l8gn.vercel.app/",
-    github: "https://github.com/ravikantjoshi/green-cart",
+    github: "https://github.com/ravikantjoshi/greenCart",
   },
   {
     title: "E-Commerce TechStore",
