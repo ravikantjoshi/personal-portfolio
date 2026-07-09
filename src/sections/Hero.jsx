@@ -76,18 +76,28 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-               Hi, I'm Ravikant Joshi — a Frontend Developer with 4+ years of overall experience, including 3+ years in React, building scalable, high-performance web applications using React, JavaScript, TypeScript, and modern frontend technologies.
+                Hi, I'm Ravikant Joshi — a Frontend Developer with 4+ years of
+                overall experience, including 3+ years in React, building
+                scalable, high-performance web applications using React,
+                JavaScript, TypeScript, and modern frontend technologies.
               </p>
             </div>
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
               <Button size="lg">
-                Contact Me <ArrowRight className="w-5 h-5" />
+                <a href="tel:+917838553357">Contact Me</a>{" "}
+                <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
-                <Download className="w-5 h-5" />
-                Download CV
+              <AnimatedBorderButton asChild>
+                <a
+                  href="/Ravikant_React_Resume.pdf"
+                  download="Ravikant_Resume.pdf"
+                  className="flex items-center gap-2"
+                >
+                  <Download className="w-5 h-5" />
+                  Download CV
+                </a>
               </AnimatedBorderButton>
             </div>
 
@@ -96,7 +106,10 @@ export const Hero = () => {
               <span className="text-sm text-muted-foreground">Follow me: </span>
               {[
                 { icon: Github, href: "https://github.com/ravikantjoshi" },
-                { icon: Linkedin, href: "https://www.linkedin.com/in/ravikant-joshi-966815152/" },
+                {
+                  icon: Linkedin,
+                  href: "https://www.linkedin.com/in/ravikant-joshi-966815152/",
+                },
                 // { icon: Twitter, href: "#" },
               ].map((social, idx) => (
                 <a

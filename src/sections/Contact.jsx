@@ -26,7 +26,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: "Location",
-    value: "Hydrabad, India • Open to Relocation",
+    value: "Patrika Nagar, Hyderabad, Telangana, India • Open to Relocation",
     href: "#",
   },
 ];
